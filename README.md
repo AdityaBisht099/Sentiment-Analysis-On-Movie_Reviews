@@ -5,3 +5,4 @@ The goal is to automatically classify a movie review as Positive or Negative bas
 
 Sentiment analysis is a key application of Natural Language Processing (NLP) and is widely used in recommendation systems, customer feedback analysis, and social media monitoring.
  
+ 
